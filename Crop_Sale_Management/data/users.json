@@ -1,0 +1,20 @@
+[
+    {
+        "user_id": 1,
+        "name": "Dinnu",
+        "role": "Farmer",
+        "password": "Dinnu123"
+    },
+    {
+        "user_id": 2,
+        "name": "Meena",
+        "role": "Management",
+        "password": "admin123"
+    },
+    {
+        "user_id": 3,
+        "name": "Arun",
+        "role": "Customer",
+        "password": "cust123"
+    }
+]
